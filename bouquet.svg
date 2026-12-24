@@ -1,0 +1,137 @@
+<svg viewBox="0 0 380 460" width="380" height="460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bouquet of white and pink lilies">
+  <defs>
+    <linearGradient id="wrapBackGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a82635" />
+      <stop offset="100%" stop-color="#6b101b" />
+    </linearGradient>
+    <linearGradient id="wrapFrontLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e1f2e" />
+      <stop offset="100%" stop-color="#630d17" />
+    </linearGradient>
+    <linearGradient id="wrapFrontRight" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8c1926" />
+      <stop offset="100%" stop-color="#580a13" />
+    </linearGradient>
+    <linearGradient id="paperCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff4e6" />
+      <stop offset="100%" stop-color="#ebd2b5" />
+    </linearGradient>
+    <linearGradient id="goldBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b88332" />
+      <stop offset="48%" stop-color="#f7e4a8" />
+      <stop offset="100%" stop-color="#b98637" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#255734" />
+      <stop offset="100%" stop-color="#599d65" />
+    </linearGradient>
+    <linearGradient id="whiteLilyPetal" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#ddebc7" />
+      <stop offset="28%" stop-color="#fff8fa" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="pinkLilyPetal" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#dc5281" />
+      <stop offset="45%" stop-color="#ffc5d7" />
+      <stop offset="100%" stop-color="#fff6f9" />
+    </linearGradient>
+    <linearGradient id="budGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#b8d19a" />
+      <stop offset="45%" stop-color="#ffd9e5" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+
+    <path id="lilyPetalPath" d="M0,0 C-15,-14 -19,-38 0,-56 C19,-38 15,-14 0,0 Z" />
+
+    <g id="lilyStamens">
+      <path d="M0,0 Q-6,-14 -10,-22" stroke="#cedba0" stroke-width="1.4" fill="none" />
+      <path d="M0,0 Q6,-14 10,-22" stroke="#cedba0" stroke-width="1.4" fill="none" />
+      <path d="M0,0 Q-14,-4 -20,-6" stroke="#cedba0" stroke-width="1.4" fill="none" />
+      <path d="M0,0 Q14,-4 20,-6" stroke="#cedba0" stroke-width="1.4" fill="none" />
+      <path d="M0,0 Q-7,10 -10,17" stroke="#cedba0" stroke-width="1.4" fill="none" />
+      <path d="M0,0 Q7,10 10,17" stroke="#cedba0" stroke-width="1.4" fill="none" />
+      <ellipse cx="-10" cy="-23" rx="3.4" ry="1.8" transform="rotate(-35 -10 -23)" fill="#d67824" />
+      <ellipse cx="10" cy="-23" rx="3.4" ry="1.8" transform="rotate(35 10 -23)" fill="#d67824" />
+      <ellipse cx="-21" cy="-6" rx="3.2" ry="1.7" transform="rotate(12 -21 -6)" fill="#e08d30" />
+      <ellipse cx="21" cy="-6" rx="3.2" ry="1.7" transform="rotate(-12 21 -6)" fill="#e08d30" />
+      <ellipse cx="-10" cy="18" rx="3.2" ry="1.7" transform="rotate(42 -10 18)" fill="#d67824" />
+      <ellipse cx="10" cy="18" rx="3.2" ry="1.7" transform="rotate(-42 10 18)" fill="#d67824" />
+      <circle cx="0" cy="-2" r="3" fill="#c7db94" />
+    </g>
+
+    <g id="whiteLily">
+      <use href="#lilyPetalPath" fill="url(#whiteLilyPetal)" stroke="#ecdce0" stroke-width="0.9" />
+      <use href="#lilyPetalPath" fill="url(#whiteLilyPetal)" stroke="#ecdce0" stroke-width="0.9" transform="rotate(120)" />
+      <use href="#lilyPetalPath" fill="url(#whiteLilyPetal)" stroke="#ecdce0" stroke-width="0.9" transform="rotate(240)" />
+      <use href="#lilyPetalPath" fill="url(#whiteLilyPetal)" stroke="#f2e4e8" stroke-width="0.9" transform="rotate(60) scale(0.96)" />
+      <use href="#lilyPetalPath" fill="url(#whiteLilyPetal)" stroke="#f2e4e8" stroke-width="0.9" transform="rotate(180) scale(0.96)" />
+      <use href="#lilyPetalPath" fill="url(#whiteLilyPetal)" stroke="#f2e4e8" stroke-width="0.9" transform="rotate(300) scale(0.96)" />
+      <circle cx="-4" cy="-12" r="1.2" fill="#e89cb6" />
+      <circle cx="5" cy="-15" r="1.1" fill="#e89cb6" />
+      <circle cx="8" cy="7" r="1.2" fill="#e89cb6" />
+      <circle cx="-9" cy="6" r="1.1" fill="#e89cb6" />
+      <circle cx="2" cy="13" r="1.1" fill="#e89cb6" />
+      <use href="#lilyStamens" />
+    </g>
+
+    <g id="pinkLily">
+      <use href="#lilyPetalPath" fill="url(#pinkLilyPetal)" stroke="#e79fb6" stroke-width="0.9" />
+      <use href="#lilyPetalPath" fill="url(#pinkLilyPetal)" stroke="#e79fb6" stroke-width="0.9" transform="rotate(120)" />
+      <use href="#lilyPetalPath" fill="url(#pinkLilyPetal)" stroke="#e79fb6" stroke-width="0.9" transform="rotate(240)" />
+      <use href="#lilyPetalPath" fill="url(#pinkLilyPetal)" stroke="#f1adc2" stroke-width="0.9" transform="rotate(60) scale(0.95)" />
+      <use href="#lilyPetalPath" fill="url(#pinkLilyPetal)" stroke="#f1adc2" stroke-width="0.9" transform="rotate(180) scale(0.95)" />
+      <use href="#lilyPetalPath" fill="url(#pinkLilyPetal)" stroke="#f1adc2" stroke-width="0.9" transform="rotate(300) scale(0.95)" />
+      <circle cx="-3" cy="-14" r="1.3" fill="#b82f5e" />
+      <circle cx="4" cy="-18" r="1.1" fill="#b82f5e" />
+      <circle cx="10" cy="4" r="1.2" fill="#b82f5e" />
+      <circle cx="-11" cy="5" r="1.2" fill="#b82f5e" />
+      <circle cx="0" cy="15" r="1.2" fill="#b82f5e" />
+      <use href="#lilyStamens" />
+    </g>
+
+    <g id="lilyBud">
+      <path d="M0,0 C-9,-14 -10,-34 0,-46 C10,-34 9,-14 0,0 Z" fill="url(#budGrad)" stroke="#ebb7c8" stroke-width="0.8" />
+      <path d="M-2,-4 Q-7,-12 -4,-22" stroke="#6aa570" stroke-width="1.6" fill="none" />
+      <path d="M2,-4 Q7,-12 4,-22" stroke="#6aa570" stroke-width="1.6" fill="none" />
+    </g>
+  </defs>
+
+  <path d="M190,295 C90,235 28,170 46,96 C62,36 144,30 190,98 C236,30 318,36 334,96 C352,170 290,235 190,295 Z" fill="url(#wrapBackGrad)" />
+  <path d="M190,280 C105,222 50,165 66,104 C80,54 146,50 190,110 C234,50 300,54 314,104 C330,165 275,222 190,280 Z" fill="url(#paperCream)" />
+
+  <g fill="url(#leafGrad)">
+    <path d="M140,210 Q90,130 72,78 Q106,122 152,198 Z" />
+    <path d="M240,210 Q290,130 308,78 Q274,122 228,198 Z" />
+    <path d="M188,200 Q168,118 156,66 Q180,112 198,196 Z" />
+    <path d="M192,200 Q212,118 224,66 Q200,112 182,196 Z" />
+    <path d="M116,222 Q68,186 58,150 Q92,176 130,214 Z" />
+    <path d="M264,222 Q312,186 322,150 Q288,176 250,214 Z" />
+  </g>
+
+  <use href="#lilyBud" transform="translate(150, 128) rotate(-26) scale(0.95)" />
+  <use href="#lilyBud" transform="translate(230, 128) rotate(26) scale(0.95)" />
+  <use href="#lilyBud" transform="translate(100, 168) rotate(-52) scale(0.85)" />
+  <use href="#lilyBud" transform="translate(280, 168) rotate(52) scale(0.85)" />
+
+  <use href="#whiteLily" transform="translate(132, 148) rotate(-20) scale(0.86)" />
+  <use href="#whiteLily" transform="translate(248, 148) rotate(20) scale(0.86)" />
+  <use href="#pinkLily" transform="translate(190, 134) rotate(8) scale(0.90)" />
+  <use href="#pinkLily" transform="translate(114, 198) rotate(-28) scale(0.80)" />
+  <use href="#pinkLily" transform="translate(266, 198) rotate(28) scale(0.80)" />
+  <use href="#whiteLily" transform="translate(156, 190) rotate(-14) scale(0.90)" />
+  <use href="#whiteLily" transform="translate(224, 190) rotate(14) scale(0.90)" />
+  <use href="#pinkLily" transform="translate(190, 218) rotate(2) scale(0.94)" />
+
+  <path d="M68,194 Q134,248 190,286 Q246,248 312,194 L228,338 L152,338 Z" fill="url(#paperCream)" />
+  <path d="M146,334 L234,334 L274,428 Q190,450 106,428 Z" fill="#6d111c" />
+  <path d="M168,334 L148,434 M190,334 L190,439 M212,334 L232,434" stroke="#530a13" stroke-width="2" opacity="0.5" />
+  <path d="M58,206 Q128,258 196,308 L226,336 L146,336 Z" fill="url(#wrapFrontLeft)" />
+  <path d="M322,206 Q252,258 184,308 L154,336 L234,336 Z" fill="url(#wrapFrontRight)" />
+
+  <rect x="140" y="322" width="100" height="22" rx="7" fill="url(#goldBand)" />
+  <path d="M176,342 Q150,382 118,416 L138,422 Q166,386 188,346 Z" fill="url(#goldBand)" />
+  <path d="M204,342 Q230,382 262,416 L242,422 Q214,386 192,346 Z" fill="url(#goldBand)" />
+  <circle cx="190" cy="333" r="13" fill="#f7e3a8" stroke="#c08b36" stroke-width="1.5" />
+  <circle cx="190" cy="349" r="3" fill="none" stroke="#e4bc69" stroke-width="1.6" />
+  <path d="M190,384 C172,370 166,359 175,351 C182,346 188,352 190,356 C192,352 198,346 205,351 C214,359 208,370 190,384 Z" fill="url(#goldBand)" stroke="#b88332" stroke-width="1" />
+</svg>

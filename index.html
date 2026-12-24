@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Christmas Gift For You</title>
+
+  <!-- Open Graph tags for DM previews (replace URLs after hosting) -->
+  <meta property="og:title" content="Someone sent you a Christmas gift!" />
+  <meta property="og:description" content="Tap to unwrap your surprise, lilies, and letter." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://YOUR-SITE-URL.com/preview.png" />
+  <meta property="og:url" content="https://YOUR-SITE-URL.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="mode-gift">
+
+  <audio id="xmasAudio" loop preload="metadata"></audio>
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Toggle music">♪ Pause Song</button>
+
+  <div class="ambient-dots" id="ambientDots" aria-hidden="true"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+  <div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
+
+  <!-- Stage 1: Wrapped Christmas Present -->
+  <section class="screen screen-gift active" id="screenGift">
+    <p class="gift-kicker" id="giftKicker">A little something for you</p>
+
+    <button class="gift-btn" id="giftBtn" type="button" aria-label="Tap to open Christmas present">
+      <span class="gift-glow"></span>
+      <span class="gift-bow">
+        <span class="bow-loop left"></span>
+        <span class="bow-loop right"></span>
+        <span class="bow-tail left"></span>
+        <span class="bow-tail right"></span>
+        <span class="bow-knot"></span>
+      </span>
+      <span class="gift-lid">
+        <span class="lid-ribbon"></span>
+      </span>
+      <span class="gift-base">
+        <span class="ribbon-v"></span>
+        <span class="ribbon-h"></span>
+      </span>
+    </button>
+
+    <p class="tap-hint">Tap the present to unwrap</p>
+  </section>
+
+  <!-- Stage 2: Merry Christmas Reveal -->
+  <section class="screen screen-merry" id="screenMerry">
+    <span class="merry-star">★</span>
+    <h1 class="merry-title" id="merryTitle">Merry Christmas!</h1>
+    <p class="merry-subtitle" id="merrySubtitle"></p>
+    <button class="merry-next-btn" id="toBouquetBtn" type="button">Tap for your flowers →</button>
+  </section>
+
+  <!-- Stage 3: Lily Bouquet & Falling Petals -->
+  <section class="screen screen-bouquet" id="screenBouquet">
+    <button class="bouquet-btn" id="bouquetBtn" type="button" aria-label="Open your letter">
+      <img src="bouquet.svg" alt="Bouquet of white and pink lilies" width="380" height="460" />
+    </button>
+
+    <p class="bouquet-caption" id="bouquetCaption"></p>
+
+    <div class="stage-actions">
+      <button class="pill-btn" id="readLetterBtn" type="button">Read Your Letter</button>
+      <button class="pill-btn secondary" id="replayBtn" type="button">Replay Gift</button>
+      <button class="pill-btn secondary" id="openCreatorTopBtn" type="button">Create Your Own</button>
+    </div>
+  </section>
+
+  <!-- Stage 4: Heartfelt Letter Modal -->
+  <div class="overlay" id="cardOverlay">
+    <article class="card theme-christmas" id="card">
+      <div class="card-inner">
+        <button class="close-btn" id="closeCardBtn" type="button" aria-label="Close card">&times;</button>
+
+        <span class="deco star" style="top:16px; left:20px; font-size:26px;">★</span>
+        <span class="deco star" style="top:34px; right:52px; font-size:15px;">★</span>
+        <span class="deco star" style="top:160px; right:14px; font-size:24px;">★</span>
+        <span class="deco" style="top:22px; right:82px; font-size:22px;">🎄</span>
+        <span class="deco" style="bottom:68px; left:18px; font-size:28px;">🎄</span>
+        <span class="deco dot" style="top:138px; left:36px; background:#34c759;"></span>
+        <span class="deco dot" style="bottom:118px; right:26px; background:#fff; animation-delay:0.8s;"></span>
+        <span class="deco dot" style="bottom:86px; right:48px; background:#f3c442; animation-delay:1.4s;"></span>
+
+        <div class="note-content">
+          <p class="note-to" id="noteTo"></p>
+          <p class="note-greeting" id="noteGreeting"></p>
+          <p class="note-body" id="noteBody"></p>
+          <p class="note-sender" id="noteSender"></p>
+        </div>
+
+        <footer class="card-footer">
+          <span id="siteNameLabel"></span>
+          <button class="create-link" id="createBtn" type="button">Create Your Own →</button>
+        </footer>
+      </div>
+    </article>
+  </div>
+
+  <!-- Create Your Own Modal -->
+  <div class="overlay" id="creatorOverlay">
+    <div class="creator-card">
+      <button class="close-btn" id="closeCreatorBtn" type="button" aria-label="Close builder">&times;</button>
+      <h2>Make a Bouquet Note</h2>
+
+      <form id="creatorForm">
+        <div class="field">
+          <label for="inputTo">Recipient line</label>
+          <input id="inputTo" type="text" placeholder="Dearest..." required />
+        </div>
+        <div class="field">
+          <label for="inputGreeting">Short greeting</label>
+          <input id="inputGreeting" type="text" placeholder="Merry Christmas!" />
+        </div>
+        <div class="field">
+          <label for="inputBody">Your message</label>
+          <textarea id="inputBody" placeholder="Write something heartfelt..." required></textarea>
+        </div>
+        <div class="field">
+          <label for="inputSender">Sign-off</label>
+          <input id="inputSender" type="text" placeholder="Always yours, ..." />
+        </div>
+        <div class="field">
+          <label for="inputTheme">Card theme</label>
+          <select id="inputTheme">
+            <option value="christmas">Christmas Red</option>
+            <option value="valentine">Valentine Rose</option>
+            <option value="midnight">Midnight Blue</option>
+          </select>
+        </div>
+        <button type="submit" class="pill-btn" style="width:100%;">Generate Share Link</button>
+      </form>
+
+      <div class="share-output" id="shareOutput">
+        <label style="font-size:12px; font-weight:600;">Send this link:</label>
+        <input id="shareUrlInput" type="text" readonly />
+        <div class="share-btns">
+          <button type="button" class="pill-btn" id="copyLinkBtn">Copy Link</button>
+          <a class="pill-btn secondary" id="previewLinkBtn" href="#">Open Preview</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
