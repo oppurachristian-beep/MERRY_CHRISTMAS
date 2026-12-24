@@ -44,7 +44,7 @@ body.mode-bouquet {
   transform: scale(1);
 }
 
-/* Falling snow (paused automatically on bouquet stage to save memory) */
+/* Falling snow (hidden on bouquet stage to save memory) */
 .ambient-dots {
   position: fixed;
   inset: 0;
@@ -456,6 +456,7 @@ body.mode-bouquet .petals-layer {
   cursor: pointer;
   box-shadow: 0 8px 20px rgba(124, 31, 26, 0.26);
   transition: transform 0.15s ease;
+  touch-action: manipulation;
 }
 
 .pill-btn.secondary {
@@ -467,7 +468,7 @@ body.mode-bouquet .petals-layer {
   transform: translateY(-2px);
 }
 
-/* Modals (solid translucent scrim avoids GPU blur crashes on older phones) */
+/* Modals */
 .overlay {
   position: fixed;
   inset: 0;
@@ -480,6 +481,10 @@ body.mode-bouquet .petals-layer {
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.25s ease;
+}
+
+#creatorOverlay {
+  z-index: 120;
 }
 
 .overlay.open {
@@ -529,7 +534,7 @@ body.mode-bouquet .petals-layer {
   position: relative;
   border: 2px dashed var(--dash-color);
   border-radius: 15px;
-  padding: 28px 24px 20px;
+  padding: 28px 24px 16px;
   min-height: 410px;
   display: flex;
   flex-direction: column;
@@ -547,8 +552,9 @@ body.mode-bouquet .petals-layer {
   font-size: 26px;
   line-height: 1;
   cursor: pointer;
-  z-index: 5;
-  padding: 4px;
+  z-index: 8;
+  padding: 6px;
+  touch-action: manipulation;
 }
 
 .note-content {
@@ -580,27 +586,33 @@ body.mode-bouquet .petals-layer {
 
 .card-footer {
   position: relative;
-  z-index: 2;
+  z-index: 6;
   margin-top: 24px;
-  padding-top: 14px;
+  padding-top: 10px;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  opacity: 0.92;
 }
 
 .create-link {
+  position: relative;
+  z-index: 7;
   background: none;
   border: none;
   color: #fff;
-  font: 600 11px/1 'DM Sans', sans-serif;
+  font: 600 12px/1.2 'DM Sans', sans-serif;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  padding: 12px 10px;
   cursor: pointer;
+  -webkit-tap-highlight-color: rgba(255, 255, 255, 0.2);
+  touch-action: manipulation;
+}
+
+.create-link:hover,
+.create-link:active {
+  text-decoration: underline;
 }
 
 .deco {
