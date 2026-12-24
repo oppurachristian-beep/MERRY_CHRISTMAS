@@ -35,8 +35,6 @@ document.getElementById('giftKicker').textContent = cfg.giftKicker || 'A little 
 document.getElementById('merryTitle').textContent = cfg.merryTitle || 'Merry Christmas!';
 document.getElementById('merrySubtitle').textContent = cfg.merrySubtitle || '';
 document.getElementById('bouquetCaption').textContent = cfg.bouquetCaption || '';
-document.getElementById('siteNameLabel').textContent = cfg.siteName || 'Digital Bouquet';
-
 document.getElementById('noteTo').textContent = params.has('to') ? params.get('to') : (cfg.to || '');
 document.getElementById('noteGreeting').textContent = params.has('greeting') ? params.get('greeting') : (cfg.greeting || '');
 document.getElementById('noteBody').textContent = params.has('msg') ? params.get('msg') : (cfg.message || '');

@@ -1,5 +1,4 @@
 window.GIFT_CONFIG = {
-  siteName: 'YourSiteName',
   songFile: 'all-i-want-for-christmas.mp3',
   giftKicker: 'A little something for you',
   merryTitle: 'Merry Christmas!',
